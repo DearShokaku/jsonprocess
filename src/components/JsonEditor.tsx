@@ -78,7 +78,6 @@ const JsonEditor = ({ value, onChange, parseError }: JsonEditorProps) => {
           foldingHighlight: true,
           foldingImportsByDefault: true,
           bracketPairColorization: { enabled: true },
-          brackets: { enabled: true },
           renderLineHighlight: 'all',
           cursorBlinking: 'smooth',
           cursorSmoothCaretAnimation: 'on',
